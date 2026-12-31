@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101b32">
+<title>PESEL OTP - Poland SMS</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:20px;font-family:Arial,sans-serif;background:linear-gradient(145deg,#101b32,#07101f);color:white}
+.container{max-width:500px;margin:auto}
+header{text-align:center;padding:25px 10px}
+.flag{font-size:55px}
+h1{font-size:34px;color:#66e6b1;margin:10px}
+.subtitle{color:#aab8ca}
+.card{background:#182b49;border:1px solid #294466;padding:20px;border-radius:17px;margin-bottom:16px}
+.card h2{margin-top:0;font-size:19px}
+.number{font-size:22px;font-weight:bold;color:#66e6b1;margin:15px 0}
+button{width:100%;border:0;border-radius:10px;padding:14px;background:#66e6b1;color:#09251b;font-weight:bold;font-size:15px;cursor:pointer}
+.secondary{background:#294466;color:white}
+.warning{background:#49351e;color:#ffe0a6;padding:15px;border-radius:12px;font-size:13px;line-height:1.5;margin-bottom:20px}
+footer{text-align:center;color:#8fa2ba;font-size:12px;padding:20px 5px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="flag">🇵🇱</div>
+<h1>PESEL OTP</h1>
+<div class="subtitle">POLAND SMS RECEIVER</div>
+<p>Numeri pubblici · Prefisso +48</p>
+</header>
+
+<div class="warning">
+⚠️ Le caselle pubbliche sono condivise:
+chiunque potrebbe leggere i messaggi.
+Non usarle per banca, pagamenti o account importanti.
+</div>
+
+<div class="card">
+<h2>🇵🇱 Numeri polacchi</h2>
+<p>Consulta i numeri +48 disponibili.</p>
+<div class="number">+48 POLAND</div>
+<button onclick="openService('https://www.dogesms.com/freesms/pl')">VISUALIZZA NUMERI</button>
+</div>
+
+<div class="card">
+<h2>📩 Temp Number</h2>
+<p>Numeri temporanei polacchi.</p>
+<button onclick="openService('https://temp-number.com/countries/poland')">APRI SERVIZIO SMS</button>
+</div>
+
+<div class="card">
+<h2>📨 SparkSMS</h2>
+<p>Controlla la disponibilità.</p>
+<button onclick="openService('https://sparksms.app/free-numbers/poland')">APRI SPARKSMS</button>
+</div>
+
+<div class="card">
+<h2>🌐 SMSToMe</h2>
+<p>Seleziona Poland (+48), se disponibile.</p>
+<button class="secondary" onclick="openService('https://smstome.com/')">APRI SMSTOME</button>
+</div>
+
+<div class="card">
+<h2>ℹ️ Come funziona</h2>
+<p>
+1. Apri un servizio.<br><br>
+2. Seleziona un numero +48 disponibile.<br><br>
+3. Consulta la casella SMS sul sito esterno.<br><br>
+4. Controlla se il mittente accetta numeri pubblici.
+</p>
+</div>
+
+<footer>
+PESEL OTP © 2026<br>
+Pannello informativo indipendente.
+</footer>
+</div>
+
+<script>
+function openService(url){
+window.open(url,'_blank','noopener,noreferrer');
+}
+</script>
+</body>
+</html>
